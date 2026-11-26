@@ -1,0 +1,48 @@
+<audio id="welcomeSound" src="bye.mp3" preload="auto"></audio>
+
+<script>
+window.addEventListener("load", () => {
+
+    if (sessionStorage.getItem("playWelcomeSound") === "yes") {
+
+        sessionStorage.removeItem("playWelcomeSound");
+
+        const sound = document.getElementById("welcomeSound");
+
+        sound.play().catch(error => {
+            console.log("Sound playback was blocked");
+        });
+    }
+
+});
+
+</script>
+
+<!DOCTYPE html>
+<html lang="eng">
+<head>
+  <title>Document</title>
+      <script src="https://kit.fontawesome.com/5ff3848849.js"></script>
+</head>
+<body>
+  
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Delta schools / login page</title>
+    <link rel="stylesheet" href="login.css">
+        <script src="https://kit.fontawesome.com/5ff3848849.js"></script>
+</head>
+<body>
+    <div class="logo">
+        <img src="logo.png" alt="delta logo" height="200px" width="auto">
+    </div>
+<button onclick="window.location.href='homepage.html'" >get started without account</button>
+<button onclick="window.location.href='login.html'" >login</button>
+<button onclick="window.location.href='signup.html'" >sign up</button>
+<button onclick="window.location.href='getarabic.html'" >arabic</button>
+    <script>
+    sessionStorage.setItem("playWelcomeSound", "yes");
+    </script>
+</body>
+</html>
